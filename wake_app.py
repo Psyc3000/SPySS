@@ -22,6 +22,7 @@ def main():
             if button.count() > 0:
                 button.first.click()
                 print("Wake-up button clicked.")
+                page.wait_for_timeout(15000)
             else:
                 print("No wake-up button found; assuming the app is already running.")
         finally:
